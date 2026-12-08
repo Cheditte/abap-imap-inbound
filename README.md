@@ -8,6 +8,8 @@
 
 Use this project to read messages from a mail server in SAP, retrieve attachments, and connect them to your own ABAP process. The supplied example lets you open the message and attachments in SAP. Add your own ABAP business action, such as linking an attachment to a document.
 
+[Read the project article on SAP Community](https://community.sap.com/t5/technology-blog-posts-by-members/reading-emails-and-attachments-in-sap-with-abap-and-imap-open-source-no-pi/ba-p/14515198)
+
 **Microsoft 365 / Exchange Online is unsupported.** This project uses IMAP with a password or app password.
 
 ## Three parts to prepare

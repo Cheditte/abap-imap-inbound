@@ -8,6 +8,8 @@
 
 Bir posta sunucusundaki e-postaları SAP'de okumak, eklerini almak ve kendi ABAP sürecinizde işlemek için bu projeyi kullanabilirsiniz. Hazır örnekle e-postayı ve eklerini SAP içinde açabilirsiniz. Ekleri bir belgeye bağlamak gibi kendi iş adımlarınızı ABAP koduyla eklersiniz.
 
+[SAP Community’de proje yazısını okuyun (İngilizce)](https://community.sap.com/t5/technology-blog-posts-by-members/reading-emails-and-attachments-in-sap-with-abap-and-imap-open-source-no-pi/ba-p/14515198)
+
 **Microsoft 365 / Exchange Online desteklenmez.** Bu proje IMAP üzerinden parola veya uygulama şifresiyle bağlanır.
 
 ## Kurulumun üç parçası
